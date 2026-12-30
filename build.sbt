@@ -8,7 +8,7 @@ version := "1.0"
 
 scalaVersion := "3.9.0"
 
-val awsSdkVersion = "2.59.7"
+val awsSdkVersion = "2.59.16"
 
 scalacOptions ++= Seq(
   "-deprecation",
